@@ -73,6 +73,12 @@ To install these solutions from the GitHub:
 
 ### Change log:
 
+### 1.1.50
+- Added: MB Way payment method
+- Added: in3 payment method
+- Added: Dankort payment method
+- Added: Discover payment method
+
 ### 1.1.49
 - Added: PostFinance Pay payment method
 
