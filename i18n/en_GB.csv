@@ -267,7 +267,7 @@ Yes,Yes
 "Automatic:","Automatic:"
 "Manual:","Manual:"
 "The URL(s) below will be used for transactions from this store, any webhook URL(s) configured in the merchant portal will be ignored.","The URL(s) below will be used for transactions from this store, any webhook URL(s) configured in the merchant portal will be ignored."
-"You are fully responsible for adding your store webhook URL in the merchant portal.", "You are fully responsible for adding your store webhook URL in the merchant portal."
+"You are fully responsible for adding your store webhook URL in the merchant portal.","You are fully responsible for adding your store webhook URL in the merchant portal."
 "Failure to do so could result in missing or incomplete orders!","Failure to do so could result in missing or incomplete orders!"
 "This is your store's unique address for receiving payment notifications. The plugin listens at this URL for real-time status updates to create and update your orders accordingly.","This is your store's unique address for receiving payment notifications. The plugin listens at this URL for real-time status updates to create and update your orders accordingly."
 "This is your store webhook URL, it will be sent with each transaction","This is your store webhook URL, it will be sent with each transaction."
@@ -283,3 +283,4 @@ Yes,Yes
 "Please ensure that Transaction Risk Analysis (TRA) is enabled with your acquirer before enabling this option. If not, all card transactions may be blocked.","Please ensure that Transaction Risk Analysis (TRA) is enabled with your acquirer before enabling this option. If not, all card transactions may be blocked."
 "Unsupported or missing country code for %1.","Unsupported or missing country code for %1."
 "Invalid phone number for %1. Expected %2-%3 characters.","Invalid phone number for %1. Expected %2-%3 characters."
+"Your payment was not completed. Please try again.","Your payment was not completed. Please try again."

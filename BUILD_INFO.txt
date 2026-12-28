@@ -1,1 +1,1 @@
-Built from Worldline-Plugins/cawl-plugin-magento-core@v1.1.50 on Wed Dec  2 15:48:29 UTC 2026
+Built from Worldline-Plugins/cawl-plugin-magento-core@v1.1.51 on Mon Dec 28 10:10:35 UTC 2026
